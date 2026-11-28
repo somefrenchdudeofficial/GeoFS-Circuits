@@ -1,25 +1,21 @@
 {
-  "bahrain": {
-    "name": "Bahrain International Circuit - Sakhir, Bahrain",
+  "bathurst": {
+    "name": "Mount Panorama Circuit - Bathurst, New South Wales, Australia",
     "layouts": {
-      "gp": {
-        "name": "Grand Prix Circuit",
-        "file": "bahrain_gp.json"
-      },
-      "outer": {
-        "name": "Outer Circuit",
-        "file": "bahrain_outer.json"
+      "default": {
+        "name": "Full Circuit",
+        "file": "bathurst.json"
       }
     }
   },
   "brandshatch": {
-    "name": "Brands Hatch - West Kingsdown, UK",
+    "name": "Brands Hatch - West Kingsdown, Kent, UK",
     "layouts": {
       "indy": {
         "name": "Indy Circuit",
         "file": "brandshatch_indy.json"
       },
-        "gp": {
+      "gp": {
         "name": "Grand Prix Circuit",
         "file": "brandshatch_gp.json"
       }
@@ -28,22 +24,9 @@
   "ctmp": {
     "name": "Canadian Tire Motorsport Park - Clarington, Ontario, Canada",
     "layouts": {
-      "gp": {
+      "default": {
         "name": "Grand Prix Course",
         "file": "ctmp.json"
-      }
-    }
-  },
-  "fuji": {
-    "name": "Fuji Speedway - Oyama, Japan",
-    "layouts": {
-      "gp": {
-        "name": "Grand Prix Circuit",
-        "file": "fuji_gp.json"
-      },
-        "gpshortcut": {
-        "name": "Grand Prix Circuit with shortcut",
-        "file": "fuji_gpshortcut.json"
       }
     }
   },
@@ -56,39 +39,12 @@
       }
     }
   },
-  "laguna_seca": {
+  "lagunaseca": {
     "name": "Laguna Seca Raceway - Monterey, California, USA",
     "layouts": {
       "default": {
         "name": "Road Course",
-        "file": "laguna_seca.json"
-      }
-    }
-  },
-  "lime_rock": {
-    "name": "Lime Rock Park - Lakeville, Connecticut, USA",
-    "layouts": {
-      "default": {
-        "name": "Road Course",
-        "file": "lime_rock.json"
-      }
-    }
-  },
-  "lusail": {
-    "name": "Lusail International Circuit - Lusail, Qatar",
-    "layouts": {
-      "default": {
-        "name": "Grand Prix Circuit",
-        "file": "lusail.json"
-      }
-    }
-  },
-    "zandvoort": {
-    "name": "Circuit Zandvoort - Zandvoort, Netherlands",
-    "layouts": {
-      "default": {
-        "name": "Grand Prix Circuit",
-        "file": "zandvoort.json"
+        "file": "lagunaseca.json"
       }
     }
   }
