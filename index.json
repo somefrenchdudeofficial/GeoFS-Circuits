@@ -1,4 +1,17 @@
 {
+  "brandshatch": {
+    "name": "Brands Hatch - West Kingsdown, UK",
+    "layouts": {
+      "indy": {
+        "name": "Indy",
+        "file": "brandshatch_indy.json"
+      },
+        "gp": {
+        "name": "Grand Prix",
+        "file": "brandshatch_gp.json"
+      }
+    }
+  },
   "paulricard": {
     "name": "Circuit Paul Ricard - Le Castellet, Var, France",
     "layouts": {
@@ -149,15 +162,6 @@
       "default": {
         "name": "Main Layout",
         "file": "red_bull_ring.json"
-      }
-    }
-  },
-  "brands_hatch": {
-    "name": "Brands Hatch - West Kingsdown, UK",
-    "layouts": {
-      "indy": {
-        "name": "Indy Layout",
-        "file": "brands_hatch_indy.json"
       }
     }
   },
