@@ -1,216 +1,36 @@
 {
+  "bahrain": {
+    "name": "Bahrain International Circuit - Sakhir, Bahrain",
+    "layouts": {
+      "gp": {
+        "name": "Grand Prix Circuit",
+        "file": "bahrain_gp.json"
+      },
+      "outer": {
+        "name": "Outer Circuit",
+        "file": "bahrain_outer.json"
+      }
+    }
+  },
   "brandshatch": {
     "name": "Brands Hatch - West Kingsdown, UK",
     "layouts": {
       "indy": {
-        "name": "Indy",
+        "name": "Indy Circuit",
         "file": "brandshatch_indy.json"
       },
         "gp": {
-        "name": "Grand Prix",
+        "name": "Grand Prix Circuit",
         "file": "brandshatch_gp.json"
-      }
-    }
-  },
-  "paulricard": {
-    "name": "Circuit Paul Ricard - Le Castellet, Var, France",
-    "layouts": {
-      "gp": {
-        "name": "Grand Prix",
-        "file": "paulricard_gp.json"
-      }
-    }
-  },
-  "vir": {
-    "name": "Virginia International Raceway - Alton, Virginia, USA",
-    "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "vir.json"
-      }
-    }
-  },
-  "hungaroring": {
-    "name": "Hungaroring - Mogyoród, Hungary",
-    "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "hungaroring.json"
-      }
-    }
-  },
-  "cota": {
-    "name": "Circuit of the Americas - Austin, Texas, USA",
-    "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "cota.json"
-      }
-    }
-  },
-  "indianapolis": {
-    "name": "Indianapolis Motor Speedway - Speedway, Indiana, USA",
-    "layouts": {
-      "gp": {
-        "name": "Grand Prix (GP)",
-        "file": "indianapolis.json"
-      }
-    }
-  },
-  "istanbul": {
-    "name": "Istanbul Park - Istanbul, Turkey",
-    "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "istanbul.json"
-      }
-    }
-  },
-  "albert_park": {
-    "name": "Albert Park Circuit - Melbourne, Victoria, Australia",
-    "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "albert_park.json"
       }
     }
   },
   "ctmp": {
     "name": "Canadian Tire Motorsport Park - Clarington, Ontario, Canada",
     "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "ctmp.json"
-      }
-    }
-  },
-  "bathurst": {
-    "name": "Mount Panorama Circuit - Bathurst, New South Wales, Australia",
-    "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "bathurst.json"
-      }
-    }
-  },
-  "laguna_seca": {
-    "name": "Laguna Seca Raceway - Monterey, California, USA",
-    "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "laguna_seca.json"
-      }
-    }
-  },
-  "mexico": {
-    "name": "Autódromo Hermanos Rodríguez - Mexico City, Mexico",
-    "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "mexico.json"
-      }
-    }
-  },
-  "interlagos": {
-    "name": "Autódromo José Carlos Pace - Interlagos, São Paulo, Brazil",
-    "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "interlagos.json"
-      }
-    }
-  },
-  "yasmarina": {
-    "name": "Yas Marina Circuit - Abu Dhabi, UAE",
-    "layouts": {
-        "gp": {
-        "name": "Grand Prix",
-        "file": "yasmarina_gp.json"
-      }
-    }
-  },
-  "norisring": {
-    "name": "Norisring - Nuremberg, Germany",
-    "layouts": {
-        "street": {
-        "name": "Street",
-        "file": "norisring.json"
-      }
-    }
-  },
-  "macau": {
-    "name": "Guia Circuit - Macau",
-    "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "macau.json"
-      }
-    }
-  },
-  "zandvoort": {
-    "name": "Circuit Zandvoort - Zandvoort, Netherlands",
-    "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "zandvoort.json"
-      }
-    }
-  },
-  "red_bull_ring": {
-    "name": "Red Bull Ring - Spielberg, Austria",
-    "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "red_bull_ring.json"
-      }
-    }
-  },
-  "lime_rock": {
-    "name": "Lime Rock Park - Lakeville, Connecticut, USA",
-    "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "lime_rock.json"
-      }
-    }
-  },
-  "long_beach": {
-    "name": "Long Beach Street Circuit - Long Beach, California, USA",
-    "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "long_beach.json"
-      }
-    }
-  },
-  "baku": {
-    "name": "Baku City Circuit - Baku, Azerbaijan",
-    "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "baku.json"
-      }
-    }
-  },
-  "lusail": {
-    "name": "Lusail International Circuit - Lusail, Qatar",
-    "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "lusail.json"
-      }
-    }
-  },
-  "bahrain": {
-    "name": "Bahrain International Circuit - Sakhir, Bahrain",
-    "layouts": {
       "gp": {
-        "name": "Grand Prix",
-        "file": "bahrain_gp.json"
-      },
-      "outer": {
-        "name": "Outer",
-        "file": "bahrain_outer.json"
+        "name": "Grand Prix Course",
+        "file": "ctmp.json"
       }
     }
   },
@@ -218,12 +38,57 @@
     "name": "Fuji Speedway - Oyama, Japan",
     "layouts": {
       "gp": {
-        "name": "Grand Prix",
+        "name": "Grand Prix Circuit",
         "file": "fuji_gp.json"
       },
         "gpshortcut": {
-        "name": "Grand Prix with shortcut",
+        "name": "Grand Prix Circuit with shortcut",
         "file": "fuji_gpshortcut.json"
+      }
+    }
+  },
+  "interlagos": {
+    "name": "Autódromo José Carlos Pace - Interlagos, São Paulo, Brazil",
+    "layouts": {
+      "default": {
+        "name": "Grand Prix Circuit",
+        "file": "interlagos.json"
+      }
+    }
+  },
+  "laguna_seca": {
+    "name": "Laguna Seca Raceway - Monterey, California, USA",
+    "layouts": {
+      "default": {
+        "name": "Road Course",
+        "file": "laguna_seca.json"
+      }
+    }
+  },
+  "lime_rock": {
+    "name": "Lime Rock Park - Lakeville, Connecticut, USA",
+    "layouts": {
+      "default": {
+        "name": "Road Course",
+        "file": "lime_rock.json"
+      }
+    }
+  },
+  "lusail": {
+    "name": "Lusail International Circuit - Lusail, Qatar",
+    "layouts": {
+      "default": {
+        "name": "Grand Prix Circuit",
+        "file": "lusail.json"
+      }
+    }
+  },
+    "zandvoort": {
+    "name": "Circuit Zandvoort - Zandvoort, Netherlands",
+    "layouts": {
+      "default": {
+        "name": "Grand Prix Circuit",
+        "file": "zandvoort.json"
       }
     }
   }
