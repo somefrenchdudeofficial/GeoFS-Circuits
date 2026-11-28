@@ -1,102 +1,222 @@
 {
   "paul_ricard": {
     "name": "Circuit Paul Ricard - Le Castellet, Var, France",
-    "file": "paul_ricard.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "paul_ricard.json"
+      }
+    }
   },
-    "vir": {
+  "vir": {
     "name": "Virginia International Raceway - Alton, Virginia, USA",
-    "file": "vir.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "vir.json"
+      }
+    }
   },
-    "hungaroring": {
+  "hungaroring": {
     "name": "Hungaroring - Mogyoród, Hungary",
-    "file": "hungaroring.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "hungaroring.json"
+      }
+    }
   },
-    "cota": {
+  "cota": {
     "name": "Circuit of the Americas - Austin, Texas, USA",
-    "file": "cota.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "cota.json"
+      }
+    }
   },
-    "indianapolis": {
-    "name": "Indianapolis Motor Speedway (GP) - Speedway, Indiana, USA",
-    "file": "indianapolis.json"
+  "indianapolis": {
+    "name": "Indianapolis Motor Speedway - Speedway, Indiana, USA",
+    "layouts": {
+      "gp": {
+        "name": "Grand Prix (GP)",
+        "file": "indianapolis.json"
+      }
+    }
   },
-    "istanbul": {
+  "istanbul": {
     "name": "Istanbul Park - Istanbul, Turkey",
-    "file": "istanbul.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "istanbul.json"
+      }
+    }
   },
-    "albert_park": {
+  "albert_park": {
     "name": "Albert Park Circuit - Melbourne, Victoria, Australia",
-    "file": "albert_park.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "albert_park.json"
+      }
+    }
   },
-    "ctmp": {
+  "ctmp": {
     "name": "Canadian Tire Motorsport Park - Clarington, Ontario, Canada",
-    "file": "ctmp.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "ctmp.json"
+      }
+    }
   },
-    "bathurst": {
+  "bathurst": {
     "name": "Mount Panorama Circuit - Bathurst, New South Wales, Australia",
-    "file": "bathurst.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "bathurst.json"
+      }
+    }
   },
-    "laguna_seca": {
+  "laguna_seca": {
     "name": "Laguna Seca Raceway - Monterey, California, USA",
-    "file": "laguna_seca.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "laguna_seca.json"
+      }
+    }
   },
-    "mexico": {
+  "mexico": {
     "name": "Autódromo Hermanos Rodríguez - Mexico City, Mexico",
-    "file": "mexico.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "mexico.json"
+      }
+    }
   },
-    "interlagos": {
+  "interlagos": {
     "name": "Autódromo José Carlos Pace - Interlagos, São Paulo, Brazil",
-    "file": "interlagos.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "interlagos.json"
+      }
+    }
   },
-    "yas_marina": {
+  "yas_marina": {
     "name": "Yas Marina Circuit - Abu Dhabi, UAE",
-    "file": "yas_marina.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "yas_marina.json"
+      }
+    }
   },
-    "norisring": {
+  "norisring": {
     "name": "Norisring - Nuremberg, Germany",
-    "file": "norisring.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "norisring.json"
+      }
+    }
   },
-    "macau": {
+  "macau": {
     "name": "Guia Circuit - Macau",
-    "file": "macau.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "macau.json"
+      }
+    }
   },
-    "zandvoort": {
+  "zandvoort": {
     "name": "Circuit Zandvoort - Zandvoort, Netherlands",
-    "file": "zandvoort.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "zandvoort.json"
+      }
+    }
   },
-    "red_bull_ring": {
+  "red_bull_ring": {
     "name": "Red Bull Ring - Spielberg, Austria",
-    "file": "red_bull_ring.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "red_bull_ring.json"
+      }
+    }
   },
-    "brands_hatch_indy": {
+  "brands_hatch": {
     "name": "Brands Hatch - West Kingsdown, UK",
-    "file": "brands_hatch_indy.json"
+    "layouts": {
+      "indy": {
+        "name": "Indy Layout",
+        "file": "brands_hatch_indy.json"
+      }
+    }
   },
-    "lime_rock": {
+  "lime_rock": {
     "name": "Lime Rock Park - Lakeville, Connecticut, USA",
-    "file": "lime_rock.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "lime_rock.json"
+      }
+    }
   },
-    "long_beach": {
+  "long_beach": {
     "name": "Long Beach Street Circuit - Long Beach, California, USA",
-    "file": "long_beach.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "long_beach.json"
+      }
+    }
   },
   "baku": {
     "name": "Baku City Circuit - Baku, Azerbaijan",
-    "file": "baku.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "baku.json"
+      }
+    }
   },
   "lusail": {
     "name": "Lusail International Circuit - Lusail, Qatar",
-    "file": "lusail.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "lusail.json"
+      }
+    }
   },
-    "bahrain": {
-    "name": "Bahrain International Circuit (GP) - Sakhir, Bahrain",
-    "file": "bahrain.json"
+  "bahrain": {
+    "name": "Bahrain International Circuit - Sakhir, Bahrain",
+    "layouts": {
+      "gp": {
+        "name": "Grand Prix (GP)",
+        "file": "bahrain.json"
+      },
+      "outer": {
+        "name": "Outer Layout",
+        "file": "outer_bahrain.json"
+      }
+    }
   },
-    "outer_bahrain": {
-    "name": "Bahrain International Circuit (Outer) - Sakhir, Bahrain",
-    "file": "outer_bahrain.json"
-  },
-    "fuji": {
+  "fuji": {
     "name": "Fuji Speedway - Oyama, Japan",
-    "file": "fuji.json"
+    "layouts": {
+      "default": {
+        "name": "Main Layout",
+        "file": "fuji.json"
+      }
+    }
   }
 }
