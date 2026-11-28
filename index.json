@@ -201,21 +201,25 @@
     "name": "Bahrain International Circuit - Sakhir, Bahrain",
     "layouts": {
       "gp": {
-        "name": "Grand Prix (GP)",
-        "file": "bahrain.json"
+        "name": "Grand Prix",
+        "file": "bahrain_gp.json"
       },
       "outer": {
-        "name": "Outer Layout",
-        "file": "outer_bahrain.json"
+        "name": "Outer",
+        "file": "bahrain_outer.json"
       }
     }
   },
   "fuji": {
     "name": "Fuji Speedway - Oyama, Japan",
     "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "fuji.json"
+      "gp": {
+        "name": "Grand Prix",
+        "file": "fuji_gp.json"
+      },
+        "gpshortcut": {
+        "name": "Grand Prix with shortcut",
+        "file": "fuji_gpshortcut.json"
       }
     }
   }
