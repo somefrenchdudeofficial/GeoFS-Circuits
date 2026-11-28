@@ -107,20 +107,20 @@
       }
     }
   },
-  "yas_marina": {
+  "yasmarina": {
     "name": "Yas Marina Circuit - Abu Dhabi, UAE",
     "layouts": {
-      "default": {
-        "name": "Main Layout",
-        "file": "yas_marina.json"
+        "gp": {
+        "name": "Grand Prix",
+        "file": "yasmarina_gp.json"
       }
     }
   },
   "norisring": {
     "name": "Norisring - Nuremberg, Germany",
     "layouts": {
-      "default": {
-        "name": "Main Layout",
+        "street": {
+        "name": "Street",
         "file": "norisring.json"
       }
     }
