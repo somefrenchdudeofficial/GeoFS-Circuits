@@ -56,5 +56,14 @@
         "file": "lagunaseca.json"
       }
     }
+  },
+  "longbeach": {
+    "name": "Long Beach Street Circuit - Long Beach, California, USA",
+    "layouts": {
+      "default": {
+        "name": "Grand Prix Course",
+        "file": "longbeach.json"
+      }
+    }
   }
 }
