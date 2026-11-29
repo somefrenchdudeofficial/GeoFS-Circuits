@@ -30,6 +30,15 @@
       }
     }
   },
+  "detroit": {
+    "name": "Detroit Street Circuit - Detroit, Michigan, USA",
+    "layouts": {
+      "default": {
+        "name": "Grand Prix Circuit",
+        "file": "detroit.json"
+      }
+    }
+  },
   "interlagos": {
     "name": "Autódromo José Carlos Pace - Interlagos, São Paulo, Brazil",
     "layouts": {
