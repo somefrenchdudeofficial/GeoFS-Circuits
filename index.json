@@ -39,6 +39,15 @@
       }
     }
   },
+  "hungaroring": {
+    "name": "Hungaroring - Mogyoród, Pest, Hungary",
+    "layouts": {
+      "default": {
+        "name": "Grand Prix Circuit",
+        "file": "hungaroring.json"
+      }
+    }
+  },
   "interlagos": {
     "name": "Autódromo José Carlos Pace - Interlagos, São Paulo, Brazil",
     "layouts": {
