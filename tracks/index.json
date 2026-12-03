@@ -167,6 +167,23 @@
       }
     }
   },
+  "midohio": {
+    "name": "Mid-Ohio Sports Car Course - Lexington, Ohio, USA",
+    "layouts": {
+      "main": {
+        "name": "Main Circuit",
+        "file": "midohio_main.json"
+      },
+      "chicane": {
+        "name": "Main Circuit with chicane",
+        "file": "midohio_chicane.json"
+      },
+      "short": {
+        "name": "Short Circuit",
+        "file": "midohio_short.json"
+      }
+    }
+  },
   "redbullring": {
     "name": "Red Bull Ring - Spielberg, Styria, Austria",
     "layouts": {
