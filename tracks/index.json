@@ -17,6 +17,15 @@
       }
     }
   },
+  "baskerville": {
+    "name": "Baskerville Raceway - Old Beach, Tasmania, Australia",
+    "layouts": {
+      "default": {
+        "name": "Full Circuit",
+        "file": "baskerville.json"
+      }
+    }
+  },
   "bathurst": {
     "name": "Mount Panorama Circuit - Bathurst, New South Wales, Australia",
     "layouts": {
