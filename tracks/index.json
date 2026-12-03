@@ -87,6 +87,15 @@
       }
     }
   },
+  "daytona": {
+    "name": "Daytona International Speedway - Daytona Beach, Florida, USA",
+    "layouts": {
+      "road": {
+        "name": "Road Course",
+        "file": "daytona_road.json"
+      }
+    }
+  },
   "detroit": {
     "name": "Detroit Street Circuit - Detroit, Michigan, USA",
     "layouts": {
