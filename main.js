@@ -17,8 +17,8 @@
 
     const pageWin = typeof unsafeWindow !== 'undefined' ? unsafeWindow : window;
 
-    const TRACKS_BASE_URL = 'https://raw.githubusercontent.com/somefrenchdudeofficial/GeoFS-Circuits/refs/heads/main';
-    const INDEX_URL = 'https://raw.githubusercontent.com/somefrenchdudeofficial/GeoFS-Circuits/refs/heads/main/index.json';
+    const TRACKS_BASE_URL = 'https://raw.githubusercontent.com/somefrenchdudeofficial/GeoFS-Circuits/refs/heads/main/tracks';
+    const INDEX_URL = 'https://raw.githubusercontent.com/somefrenchdudeofficial/GeoFS-Circuits/refs/heads/main/tracks/index.json';
     const UI_POS_STORAGE_KEY = 'geofs_circuit_selector_pos_v1';
 
     const DEFAULT_KERB_BLOCK_METERS = 2.5;
