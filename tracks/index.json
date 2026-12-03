@@ -106,6 +106,19 @@
       }
     }
   },
+  "istanbul": {
+    "name": "Istanbul Park - Tuzla, Istanbul, Turkey",
+    "layouts": {
+      "gp": {
+        "name": "Grand Prix Circuit",
+        "file": "istanbul_gp.json"
+      },
+      "intermediate": {
+        "name": "Intermediate Circuit",
+        "file": "istanbul_national.json"
+      }
+    }
+  },
   "lagunaseca": {
     "name": "Laguna Seca Raceway - Monterey, California, USA",
     "layouts": {
