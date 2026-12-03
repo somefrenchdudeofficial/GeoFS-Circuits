@@ -1,4 +1,22 @@
 {
+  "albertpark": {
+    "name": "Albert Park Circuit - Melbourne, Victoria, Australia",
+    "layouts": {
+      "default": {
+        "name": "Grand Prix Circuit",
+        "file": "albertpark.json"
+      }
+    }
+  },
+  "baku": {
+    "name": "Baku City Circuit - Baku, Azerbaijan",
+    "layouts": {
+      "default": {
+        "name": "Grand Prix Circuit",
+        "file": "baku.json"
+      }
+    }
+  },
   "bathurst": {
     "name": "Mount Panorama Circuit - Bathurst, New South Wales, Australia",
     "layouts": {
@@ -81,6 +99,23 @@
       "default": {
         "name": "Grand Prix Course",
         "file": "longbeach.json"
+      }
+    }
+  },
+  "redbullring": {
+    "name": "Red Bull Ring - Spielberg, Styria, Austria",
+    "layouts": {
+      "gp": {
+        "name": "Grand Prix Circuit",
+        "file": "redbullring_gp.json"
+      },
+      "chicane": {
+        "name": "Motorcycle Grand Prix Circuit",
+        "file": "redbullring_chicane.json"
+      },
+      "sudschleife": {
+        "name": "Südschleife National Circuit",
+        "file": "redbullring_sudschleife.json"
       }
     }
   },
