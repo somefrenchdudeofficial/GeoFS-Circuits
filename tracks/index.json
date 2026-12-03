@@ -48,6 +48,15 @@
       }
     }
   },
+  "indianapolis": {
+    "name": "Indianapolis Motor Speedway - Speedway, Indiana, USA",
+    "layouts": {
+      "road": {
+        "name": "Road Course",
+        "file": "indianapolis_road.json"
+      }
+    }
+  },
   "interlagos": {
     "name": "Autódromo José Carlos Pace - Interlagos, São Paulo, Brazil",
     "layouts": {
@@ -74,5 +83,23 @@
         "file": "longbeach.json"
       }
     }
-  }
+  },
+  "sonoma": {
+    "name": "Sonoma Raceway - Sonoma, California, USA",
+    "layouts": {
+      "nascar": {
+        "name": "NASCAR Course",
+        "file": "sonoma_nascar.json"
+      }
+    }
+  },
+  "vir": {
+    "name": "Virginia International Raceway - Alton, Virginia, USA",
+    "layouts": {
+      "full": {
+        "name": "Full Course",
+        "file": "vir_full.json"
+      }
+    }
+  },
 }
