@@ -208,6 +208,14 @@
       "gp": {
         "name": "Grand Prix Circuit",
         "file": "yasmarina_gp.json"
+      },
+      "corkscrew": {
+        "name": "Corkscrew Circuit",
+        "file": "yasmarina_corkscrew.json"
+      },
+      "north": {
+        "name": "North Circuit",
+        "file": "yasmarina_north.json"
       }
     }
   },
