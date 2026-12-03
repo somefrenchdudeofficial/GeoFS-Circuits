@@ -217,6 +217,10 @@
       "gp": {
         "name": "Grand Prix Circuit",
         "file": "zandvoort_gp.json"
+      },
+      "national": {
+        "name": "National Circuit",
+        "file": "zandvoort_national.json"
       }
     }
   }
