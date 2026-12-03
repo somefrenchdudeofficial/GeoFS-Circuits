@@ -8,6 +8,19 @@
       }
     }
   },
+  "bahrain": {
+    "name": "Bahrain International Circuit - Sakhir, Bahrain",
+    "layouts": {
+      "gp": {
+        "name": "Grand Prix Circuit",
+        "file": "bahrain_gp.json"
+      },
+      "outer": {
+        "name": "Outer Circuit",
+        "file": "bahrain_outer.json"
+      }
+    }
+  },
   "baku": {
     "name": "Baku City Circuit - Baku, Azerbaijan",
     "layouts": {
@@ -45,6 +58,23 @@
       "gp": {
         "name": "Grand Prix Circuit",
         "file": "brandshatch_gp.json"
+      }
+    }
+  },
+  "cota": {
+    "name": "Circuit of the Americas - Austin, Texas, USA",
+    "layouts": {
+      "gp": {
+        "name": "Grand Prix Circuit",
+        "file": "cota_gp.json"
+      },
+      "national": {
+        "name": "National Circuit",
+        "file": "cota_national.json"
+      },
+      "nascar": {
+        "name": "NASCAR National Circuit",
+        "file": "cota_nascar.json"
       }
     }
   },
@@ -171,5 +201,22 @@
         "file": "vir_full.json"
       }
     }
-  }
+  },
+  "yasmarina": {
+    "name": "Yas Marina Circuit - Yas Island, Abu Dhabi, UAE",
+    "layouts": {
+      "gp": {
+        "name": "Grand Prix Circuit",
+        "file": "yasmarina_gp.json"
+      }
+    }
+  },
+  "zandvoort": {
+    "name": "Circuit Zandvoort - Zandvoort, North Holland, Netherlands",
+    "layouts": {
+      "gp": {
+        "name": "Grand Prix Circuit",
+        "file": "zandvoort_gp.json"
+      }
+    }
 }
