@@ -57,6 +57,19 @@
       }
     }
   },
+  "fuji": {
+    "name": "Fuji Speedway - Oyama, Shizuoka, Japan",
+    "layouts": {
+      "gp": {
+        "name": "Grand Prix Circuit",
+        "file": "fuji_gp.json"
+      },
+      "shortcut": {
+        "name": "Grand Prix Circuit with shortcut",
+        "file": "fuji_shortcut.json"
+      }
+    }
+  },
   "hungaroring": {
     "name": "Hungaroring - Mogyoród, Pest, Hungary",
     "layouts": {
