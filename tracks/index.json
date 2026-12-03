@@ -259,6 +259,15 @@
       }
     }
   },
+  "roadatlanta": {
+    "name": "Road Atlanta - Braselton, Georgia, USA",
+    "layouts": {
+      "gp": {
+        "name": "Grand Prix Circuit",
+        "file": "roadatlanta_gp.json"
+      }
+    }
+  },
   "redbullring": {
     "name": "Red Bull Ring - Spielberg, Styria, Austria",
     "layouts": {
