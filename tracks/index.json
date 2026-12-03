@@ -163,7 +163,7 @@
     "layouts": {
       "road": {
         "name": "Road Course",
-        "file": "limerock_.json"
+        "file": "limerock_road.json"
       },
       "uphill": {
         "name": "Road Course with uphill chicane",
