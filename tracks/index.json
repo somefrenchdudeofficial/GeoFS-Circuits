@@ -184,6 +184,28 @@
       }
     }
   },
+  "norisring": {
+    "name": "Norisring - Nuremberg, Bavaria, Germany",
+    "layouts": {
+      "default": {
+        "name": "Street Circuit",
+        "file": "norisring.json"
+      }
+    }
+  },
+  "paulricard": {
+    "name": "Circuit Paul Ricard - Le Castellet, Var, France",
+    "layouts": {
+      "gp1cv2": {
+        "name": "Grand Prix Circuit with Mistral Chicane (1C-V2)",
+        "file": "paulricard_1cv2.json"
+      },
+      "gp1av2": {
+        "name": "Grand Prix Circuit (1A-V2)",
+        "file": "paulricard_1av2.json"
+      }
+    }
+  },
   "redbullring": {
     "name": "Red Bull Ring - Spielberg, Styria, Austria",
     "layouts": {
@@ -216,6 +238,10 @@
       "full": {
         "name": "Full Course",
         "file": "vir_full.json"
+      },
+      "north": {
+        "name": "North Course",
+        "file": "vir_north.json"
       }
     }
   },
