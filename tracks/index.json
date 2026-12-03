@@ -158,12 +158,56 @@
       }
     }
   },
+  "limerock": {
+    "name": "Lime Rock Park - Lakeville, Connecticut, USA",
+    "layouts": {
+      "road": {
+        "name": "Road Course",
+        "file": "limerock_.json"
+      },
+      "uphill": {
+        "name": "Road Course with uphill chicane",
+        "file": "limerock_uphill.json"
+      },
+      "chicanes": {
+        "name": "Road Course with both chicanes",
+        "file": "limerock_chicanes.json"
+      }
+    }
+  },
   "longbeach": {
     "name": "Long Beach Street Circuit - Long Beach, California, USA",
     "layouts": {
       "default": {
         "name": "Grand Prix Course",
         "file": "longbeach.json"
+      }
+    }
+  },
+  "lusail": {
+    "name": "Lusail International Circuit - Lusail, Qatar",
+    "layouts": {
+      "gp": {
+        "name": "Grand Prix Circuit",
+        "file": "lusail_gp.json"
+      }
+    }
+  },
+  "macau": {
+    "name": "Guia Circuit - Macau",
+    "layouts": {
+      "gp": {
+        "name": "Grand Prix Circuit",
+        "file": "macau.json"
+      }
+    }
+  },
+  "mexico": {
+    "name": "Autódromo Hermanos Rodríguez - Mexico City, Mexico",
+    "layouts": {
+      "gp": {
+        "name": "Grand Prix Circuit",
+        "file": "mexico_gp.json"
       }
     }
   },
