@@ -259,6 +259,15 @@
       }
     }
   },
+  "pergusa": {
+    "name": "Autodromo di Pergusa - Pergusa, Sicily, Italy",
+    "layouts": {
+      "default": {
+        "name": "Full Course",
+        "file": "pergusa.json"
+      }
+    }
+  },
   "roadatlanta": {
     "name": "Road Atlanta - Braselton, Georgia, USA",
     "layouts": {
