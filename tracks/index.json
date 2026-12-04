@@ -316,6 +316,19 @@
       }
     }
   },
+  "watkinsglen": {
+    "name": "Watkins Glen International - Watkins Glen, New York, USA",
+    "layouts": {
+      "gp": {
+        "name": "Grand Prix Circuit",
+        "file": "watkinsglen_gp.json"
+      },
+      "short": {
+        "name": "Short Circuit",
+        "file": "watkinsglen_short.json"
+      }
+    }
+  },
   "yasmarina": {
     "name": "Yas Marina Circuit - Yas Island, Abu Dhabi, UAE",
     "layouts": {
