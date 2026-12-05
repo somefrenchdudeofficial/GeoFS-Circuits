@@ -16,5 +16,14 @@
         "file": "richmond.json"
       }
     }
+  },
+  "sonoma": {
+    "name": "Sonoma Raceway - Sonoma, California, USA",
+    "layouts": {
+      "default": {
+        "name": "NASCAR Course",
+        "file": "sonoma_nascar.json"
+      }
+    }
   }
 }
