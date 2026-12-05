@@ -1,4 +1,13 @@
 {
+  "bowmangray": {
+    "name": "Bowman Gray Stadium - Winston-Salem, North Carolina, USA",
+    "layouts": {
+      "default": {
+        "name": "Oval Course",
+        "file": "bowmangray.json"
+      }
+    }
+  },
   "richmond": {
     "name": "Richmond Raceway - Richmond, Virginia, USA",
     "layouts": {
