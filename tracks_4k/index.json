@@ -8,6 +8,15 @@
       }
     }
   },
+  "racalmuto": {
+    "name": "Autodromo Valle dei Templi - Racalmuto, Sicily, Italy",
+    "layouts": {
+      "default": {
+        "name": "Road Course",
+        "file": "racalmuto.json"
+      }
+    }
+  },
   "richmond": {
     "name": "Richmond Raceway - Richmond, Virginia, USA",
     "layouts": {
