@@ -8,6 +8,15 @@
       }
     }
   },
+  "pergusa": {
+    "name": "Autodromo di Pergusa - Pergusa, Sicily, Italy",
+    "layouts": {
+      "default": {
+        "name": "Road Course",
+        "file": "pergusa.json"
+      }
+    }
+  },
   "racalmuto": {
     "name": "Autodromo Valle dei Templi - Racalmuto, Sicily, Italy",
     "layouts": {
