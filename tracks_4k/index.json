@@ -1,0 +1,11 @@
+{
+  "richmond": {
+    "name": "Richmond",
+    "layouts": {
+      "default": {
+        "name": "Oval Course",
+        "file": "richmond.json"
+      }
+    }
+  }
+}
