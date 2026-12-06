@@ -35,6 +35,15 @@
       }
     }
   },
+  "sebring": {
+    "name": "Sebring International Raceway - Sebring, Florida, USA",
+    "layouts": {
+      "default": {
+        "name": "Grand Prix Course",
+        "file": "sebring_gp.json"
+      }
+    }
+  },
   "sonoma": {
     "name": "Sonoma Raceway - Sonoma, California, USA",
     "layouts": {
