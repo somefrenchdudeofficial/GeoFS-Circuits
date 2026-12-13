@@ -8,6 +8,15 @@
       }
     }
   },
+  "chicago": {
+    "name": "Chicago Street Course - Chicago, Michigan, USA",
+    "layouts": {
+      "default": {
+        "name": "Street Course",
+        "file": "chicago.json"
+      }
+    }
+  },
   "martinsville": {
     "name": "Martinsville Speedway - Ridgeway, Virginia, USA",
     "layouts": {
