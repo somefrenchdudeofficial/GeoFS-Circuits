@@ -52,5 +52,14 @@
         "file": "sonoma_nascar.json"
       }
     }
+  },
+  "spa": {
+    "name": "Circuit de Spa-Francorchamps - Stavelot, Belgium",
+    "layouts": {
+      "default": {
+        "name": "Grand Prix Course",
+        "file": "spa.json"
+      }
+    }
   }
 }
