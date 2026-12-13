@@ -8,6 +8,15 @@
       }
     }
   },
+  "martinsville": {
+    "name": "Martinsville Speedway - Ridgeway, Virginia, USA",
+    "layouts": {
+      "default": {
+        "name": "Oval Course",
+        "file": "martinsville.json"
+      }
+    }
+  },
   "pergusa": {
     "name": "Autodromo di Pergusa - Pergusa, Sicily, Italy",
     "layouts": {
