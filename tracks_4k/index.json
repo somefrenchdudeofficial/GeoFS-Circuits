@@ -17,6 +17,15 @@
       }
     }
   },
+  "hockenheimring": {
+    "name": "Hockenheimring - Hockenheim, Baden-Württemberg, Germany",
+    "layouts": {
+      "short": {
+        "name": "Short Course",
+        "file": "hockenheimring_short.json"
+      }
+    }
+  },
   "martinsville": {
     "name": "Martinsville Speedway - Ridgeway, Virginia, USA",
     "layouts": {
